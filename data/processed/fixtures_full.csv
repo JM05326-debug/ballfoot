@@ -3149,16 +3149,16 @@ Season,SeasonStartYear,RoundNumber,Date,HomeTeam,AwayTeam,Venue,Played
 2026-27,2026,11,2026-11-22 14:00:00,Hull,Brighton,MKM Stadium,True
 2026-27,2026,11,2026-11-22 16:30:00,Liverpool,Man United,Anfield,True
 2026-27,2026,11,2026-11-23 20:00:00,Brentford,Everton,Gtech Community Stadium,True
-2026-27,2026,12,2026-11-27 20:00:00,Nott'm Forest,Chelsea,The City Ground,False
-2026-27,2026,12,2026-11-28 15:00:00,Leeds,Coventry,Elland Road,False
-2026-27,2026,12,2026-11-28 15:00:00,Man United,Brentford,Old Trafford,False
-2026-27,2026,12,2026-11-28 17:30:00,Ipswich,Aston Villa,Portman Road,False
-2026-27,2026,12,2026-11-29 12:00:00,Everton,Liverpool,Hill Dickinson Stadium,False
-2026-27,2026,12,2026-11-29 14:05:00,Brighton,Newcastle,American Express Stadium,False
-2026-27,2026,12,2026-11-29 14:05:00,Crystal Palace,Hull,Selhurst Park,False
-2026-27,2026,12,2026-11-29 14:05:00,Fulham,Bournemouth,Craven Cottage,False
-2026-27,2026,12,2026-11-29 14:05:00,Sunderland,Tottenham,Stadium of Light,False
-2026-27,2026,12,2026-11-29 16:30:00,Arsenal,Man City,Emirates Stadium,False
+2026-27,2026,12,2026-11-27 20:00:00,Nott'm Forest,Chelsea,The City Ground,True
+2026-27,2026,12,2026-11-28 15:00:00,Leeds,Coventry,Elland Road,True
+2026-27,2026,12,2026-11-28 15:00:00,Man United,Brentford,Old Trafford,True
+2026-27,2026,12,2026-11-28 17:30:00,Ipswich,Aston Villa,Portman Road,True
+2026-27,2026,12,2026-11-29 12:00:00,Everton,Liverpool,Hill Dickinson Stadium,True
+2026-27,2026,12,2026-11-29 14:05:00,Brighton,Newcastle,American Express Stadium,True
+2026-27,2026,12,2026-11-29 14:05:00,Crystal Palace,Hull,Selhurst Park,True
+2026-27,2026,12,2026-11-29 14:05:00,Fulham,Bournemouth,Craven Cottage,True
+2026-27,2026,12,2026-11-29 14:05:00,Sunderland,Tottenham,Stadium of Light,True
+2026-27,2026,12,2026-11-29 16:30:00,Arsenal,Man City,Emirates Stadium,True
 2026-27,2026,13,2026-12-01 20:00:00,Coventry,Ipswich,Coventry Building Society Arena,False
 2026-27,2026,13,2026-12-02 19:30:00,Chelsea,Crystal Palace,Stamford Bridge,False
 2026-27,2026,13,2026-12-02 19:30:00,Hull,Nott'm Forest,MKM Stadium,False
