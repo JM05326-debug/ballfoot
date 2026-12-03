@@ -120,14 +120,14 @@ Match Number,Round Number,Date,Location,Home Team,Away Team,Result,SeasonStartYe
 120,12,29/11/2026 14:05,Stadium of Light,Sunderland,Tottenham,0 - 2,2026,2026-27
 111,12,29/11/2026 16:30,Emirates Stadium,Arsenal,Man City,2 - 2,2026,2026-27
 125,13,01/12/2026 20:00,Coventry Building Society Arena,Coventry,Ipswich,2 - 0,2026,2026-27
-124,13,02/12/2026 19:30,Stamford Bridge,Chelsea,Crystal Palace,,2026,2026-27
-126,13,02/12/2026 19:30,MKM Stadium,Hull,Nott'm Forest,,2026,2026-27
-127,13,02/12/2026 19:30,Anfield,Liverpool,Sunderland,,2026,2026-27
-128,13,02/12/2026 19:30,Etihad Stadium,Man City,Leeds,,2026,2026-27
-121,13,02/12/2026 20:15,Vitality Stadium,Bournemouth,Brighton,,2026,2026-27
-122,13,02/12/2026 20:15,Villa Park,Aston Villa,Everton,,2026,2026-27
-123,13,02/12/2026 20:15,Gtech Community Stadium,Brentford,Arsenal,,2026,2026-27
-129,13,02/12/2026 20:15,St. James' Park,Newcastle,Man United,,2026,2026-27
+124,13,02/12/2026 19:30,Stamford Bridge,Chelsea,Crystal Palace,2 - 1,2026,2026-27
+126,13,02/12/2026 19:30,MKM Stadium,Hull,Nott'm Forest,1 - 1,2026,2026-27
+127,13,02/12/2026 19:30,Anfield,Liverpool,Sunderland,2 - 1,2026,2026-27
+128,13,02/12/2026 19:30,Etihad Stadium,Man City,Leeds,2 - 0,2026,2026-27
+121,13,02/12/2026 20:15,Vitality Stadium,Bournemouth,Brighton,0 - 0,2026,2026-27
+122,13,02/12/2026 20:15,Villa Park,Aston Villa,Everton,2 - 1,2026,2026-27
+123,13,02/12/2026 20:15,Gtech Community Stadium,Brentford,Arsenal,1 - 1,2026,2026-27
+129,13,02/12/2026 20:15,St. James' Park,Newcastle,Man United,2 - 1,2026,2026-27
 130,13,03/12/2026 20:00,Tottenham Hotspur Stadium,Tottenham,Fulham,,2026,2026-27
 134,14,05/12/2026 12:30,Stamford Bridge,Chelsea,Liverpool,,2026,2026-27
 131,14,05/12/2026 15:00,Vitality Stadium,Bournemouth,Hull,,2026,2026-27
