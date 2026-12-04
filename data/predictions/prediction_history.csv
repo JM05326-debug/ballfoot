@@ -118,3 +118,4 @@ prediction_time,match_date,home_team,away_team,predicted_home,predicted_draw,pre
 2026-12-03T05:59:09,2026-12-02,Aston Villa,Everton,0.4405,0.2577,0.3018,H,1-1,2,1,H,True,0.4706,0.8199,model_v017
 2026-12-03T05:59:09,2026-12-02,Brentford,Arsenal,0.368,0.2594,0.3726,A,1-1,1,1,D,False,0.8227,1.3493,model_v017
 2026-12-03T05:59:09,2026-12-02,Newcastle,Man United,0.4178,0.2752,0.307,H,1-1,2,1,H,True,0.5089,0.8727,model_v017
+2026-12-04T06:39:59,2026-12-03,Tottenham,Fulham,0.3764,0.2646,0.359,H,1-1,1,1,D,False,0.8114,1.3296,model_v017

@@ -3160,11 +3160,12 @@ MatchID,Season,SeasonStartYear,Date,HomeTeam,AwayTeam,FTHG,FTAG,FTR,HTHG,HTAG,HT
 20261129_Everton_Liverpool,2026-27,2026,2026-11-29,Everton,Liverpool,1,1,D,1,1,D,0.71,1.59,14,21,4,3,5,9,13,8,2,1,0,0,M Oliver
 20261129_CrystalPalace_Hull,2026-27,2026,2026-11-29,Crystal Palace,Hull,2,3,A,0,1,A,1.14,1.28,9,11,4,5,5,5,9,11,1,4,0,0,J Gillett
 20261201_Coventry_Ipswich,2026-27,2026,2026-12-01,Coventry,Ipswich,2,0,H,1,0,H,2.12,1.09,21,13,8,2,4,7,8,13,0,2,0,0,A Kitchen
-20261202_AstonVilla_Everton,2026-27,2026,2026-12-02,Aston Villa,Everton,2,1,H,0,1,A,1.77,2.18,14,14,4,3,9,6,9,9,3,4,0,0,T Bramall
 20261202_Bournemouth_Brighton,2026-27,2026,2026-12-02,Bournemouth,Brighton,0,0,D,0,0,D,1.46,1.2,13,15,4,3,1,7,13,19,1,2,0,0,T Harrington
-20261202_ManCity_Leeds,2026-27,2026,2026-12-02,Man City,Leeds,2,0,H,2,0,H,1.03,0.49,11,9,3,1,5,5,9,13,0,0,0,0,C Kavanagh
 20261202_Brentford_Arsenal,2026-27,2026,2026-12-02,Brentford,Arsenal,1,1,D,0,1,A,1.41,2.9,13,17,4,6,3,3,8,11,1,2,0,0,S Barrott
+20261202_AstonVilla_Everton,2026-27,2026,2026-12-02,Aston Villa,Everton,2,1,H,0,1,A,1.77,2.18,14,14,4,3,9,6,9,9,3,4,0,0,T Bramall
+20261202_Newcastle_ManUnited,2026-27,2026,2026-12-02,Newcastle,Man United,2,1,H,1,0,H,1.97,1.4,12,13,5,3,4,3,15,11,3,3,0,0,D England
+20261202_Liverpool_Sunderland,2026-27,2026,2026-12-02,Liverpool,Sunderland,2,1,H,1,1,D,2.68,0.72,27,10,7,2,10,2,6,8,1,1,0,0,L Smith
 20261202_Hull_Nott'mForest,2026-27,2026,2026-12-02,Hull,Nott'm Forest,1,1,D,1,1,D,1.96,1.09,17,12,6,4,8,2,11,13,3,1,0,0,C Pawson
 20261202_Chelsea_CrystalPalace,2026-27,2026,2026-12-02,Chelsea,Crystal Palace,2,1,H,0,0,D,1.83,1.18,24,9,10,2,12,1,4,12,1,4,0,0,T Kirk
-20261202_Liverpool_Sunderland,2026-27,2026,2026-12-02,Liverpool,Sunderland,2,1,H,1,1,D,2.68,0.72,27,10,7,2,10,2,6,8,1,1,0,0,L Smith
-20261202_Newcastle_ManUnited,2026-27,2026,2026-12-02,Newcastle,Man United,2,1,H,1,0,H,1.97,1.4,12,13,5,3,4,3,15,11,3,3,0,0,D England
+20261202_ManCity_Leeds,2026-27,2026,2026-12-02,Man City,Leeds,2,0,H,2,0,H,1.03,0.49,11,9,3,1,5,5,9,13,0,0,0,0,C Kavanagh
+20261203_Tottenham_Fulham,2026-27,2026,2026-12-03,Tottenham,Fulham,1,1,D,0,1,A,0.49,0.85,12,9,1,2,5,1,15,8,1,2,0,0,P Tierney
