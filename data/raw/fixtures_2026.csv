@@ -229,46 +229,46 @@ Match Number,Round Number,Date,Location,Home Team,Away Team,Result,SeasonStartYe
 230,23,31/01/2027 14:00,Tottenham Hotspur Stadium,Tottenham,Sunderland,,2026,2026-27
 228,23,31/01/2027 16:30,Etihad Stadium,Man City,Arsenal,,2026,2026-27
 223,23,01/02/2027 20:00,Gtech Community Stadium,Brentford,Man United,,2026,2026-27
-231,24,06/02/2027 15:00,Emirates Stadium,Arsenal,Liverpool,,2026,2026-27
+237,24,05/02/2027 20:00,Elland Road,Leeds,Bournemouth,,2026,2026-27
+236,24,06/02/2027 12:30,Portman Road,Ipswich,Tottenham,,2026,2026-27
 232,24,06/02/2027 15:00,American Express Stadium,Brighton,Hull,,2026,2026-27
 233,24,06/02/2027 15:00,Selhurst Park,Crystal Palace,Coventry,,2026,2026-27
-234,24,06/02/2027 15:00,Hill Dickinson Stadium,Everton,Newcastle,,2026,2026-27
-235,24,06/02/2027 15:00,Craven Cottage,Fulham,Man City,,2026,2026-27
-236,24,06/02/2027 15:00,Portman Road,Ipswich,Tottenham,,2026,2026-27
-237,24,06/02/2027 15:00,Elland Road,Leeds,Bournemouth,,2026,2026-27
-238,24,06/02/2027 15:00,Old Trafford,Man United,Chelsea,,2026,2026-27
 239,24,06/02/2027 15:00,The City Ground,Nott'm Forest,Brentford,,2026,2026-27
 240,24,06/02/2027 15:00,Stadium of Light,Sunderland,Aston Villa,,2026,2026-27
-241,25,10/02/2027 20:00,Villa Park,Aston Villa,Bournemouth,,2026,2026-27
-242,25,10/02/2027 20:00,Coventry Building Society Arena,Coventry,Liverpool,,2026,2026-27
-243,25,10/02/2027 20:00,Selhurst Park,Crystal Palace,Brentford,,2026,2026-27
-244,25,10/02/2027 20:00,Hill Dickinson Stadium,Everton,Leeds,,2026,2026-27
-245,25,10/02/2027 20:00,Craven Cottage,Fulham,Nott'm Forest,,2026,2026-27
-246,25,10/02/2027 20:00,MKM Stadium,Hull,Sunderland,,2026,2026-27
-247,25,10/02/2027 20:00,Portman Road,Ipswich,Arsenal,,2026,2026-27
-248,25,10/02/2027 20:00,Old Trafford,Man United,Brighton,,2026,2026-27
-249,25,10/02/2027 20:00,St. James' Park,Newcastle,Chelsea,,2026,2026-27
-250,25,10/02/2027 20:00,Tottenham Hotspur Stadium,Tottenham,Man City,,2026,2026-27
+238,24,06/02/2027 17:30,Old Trafford,Man United,Chelsea,,2026,2026-27
+234,24,07/02/2027 14:00,Hill Dickinson Stadium,Everton,Newcastle,,2026,2026-27
+235,24,07/02/2027 14:00,Craven Cottage,Fulham,Man City,,2026,2026-27
+231,24,07/02/2027 16:30,Emirates Stadium,Arsenal,Liverpool,,2026,2026-27
+241,25,09/02/2027 19:30,Villa Park,Aston Villa,Bournemouth,,2026,2026-27
+243,25,09/02/2027 19:30,Selhurst Park,Crystal Palace,Brentford,,2026,2026-27
+246,25,09/02/2027 19:30,MKM Stadium,Hull,Sunderland,,2026,2026-27
+248,25,09/02/2027 20:15,Old Trafford,Man United,Brighton,,2026,2026-27
+242,25,10/02/2027 19:30,Coventry Building Society Arena,Coventry,Liverpool,,2026,2026-27
+244,25,10/02/2027 19:30,Hill Dickinson Stadium,Everton,Leeds,,2026,2026-27
+245,25,10/02/2027 19:30,Craven Cottage,Fulham,Nott'm Forest,,2026,2026-27
+249,25,10/02/2027 19:30,St. James' Park,Newcastle,Chelsea,,2026,2026-27
+250,25,10/02/2027 20:15,Tottenham Hotspur Stadium,Tottenham,Man City,,2026,2026-27
+247,25,11/02/2027 20:00,Portman Road,Ipswich,Arsenal,,2026,2026-27
+252,26,20/02/2027 12:30,Emirates Stadium,Arsenal,Fulham,,2026,2026-27
 251,26,20/02/2027 15:00,Vitality Stadium,Bournemouth,Crystal Palace,,2026,2026-27
-252,26,20/02/2027 15:00,Emirates Stadium,Arsenal,Fulham,,2026,2026-27
 253,26,20/02/2027 15:00,Gtech Community Stadium,Brentford,Coventry,,2026,2026-27
-254,26,20/02/2027 15:00,American Express Stadium,Brighton,Tottenham,,2026,2026-27
 255,26,20/02/2027 15:00,Stamford Bridge,Chelsea,Ipswich,,2026,2026-27
 256,26,20/02/2027 15:00,Elland Road,Leeds,Aston Villa,,2026,2026-27
-257,26,20/02/2027 15:00,Anfield,Liverpool,Hull,,2026,2026-27
-258,26,20/02/2027 15:00,Etihad Stadium,Man City,Newcastle,,2026,2026-27
-259,26,20/02/2027 15:00,The City Ground,Nott'm Forest,Man United,,2026,2026-27
 260,26,20/02/2027 15:00,Stadium of Light,Sunderland,Everton,,2026,2026-27
-261,27,27/02/2027 15:00,Villa Park,Aston Villa,Chelsea,,2026,2026-27
+258,26,20/02/2027 17:30,Etihad Stadium,Man City,Newcastle,,2026,2026-27
+257,26,21/02/2027 14:00,Anfield,Liverpool,Hull,,2026,2026-27
+259,26,21/02/2027 16:30,The City Ground,Nott'm Forest,Man United,,2026,2026-27
+254,26,22/02/2027 20:00,American Express Stadium,Brighton,Tottenham,,2026,2026-27
+265,27,26/02/2027 20:00,Craven Cottage,Fulham,Leeds,,2026,2026-27
+266,27,27/02/2027 12:30,MKM Stadium,Hull,Man City,,2026,2026-27
 262,27,27/02/2027 15:00,Coventry Building Society Arena,Coventry,Bournemouth,,2026,2026-27
 263,27,27/02/2027 15:00,Selhurst Park,Crystal Palace,Sunderland,,2026,2026-27
 264,27,27/02/2027 15:00,Hill Dickinson Stadium,Everton,Nott'm Forest,,2026,2026-27
-265,27,27/02/2027 15:00,Craven Cottage,Fulham,Leeds,,2026,2026-27
-266,27,27/02/2027 15:00,MKM Stadium,Hull,Man City,,2026,2026-27
 267,27,27/02/2027 15:00,Portman Road,Ipswich,Brighton,,2026,2026-27
-268,27,27/02/2027 15:00,Old Trafford,Man United,Arsenal,,2026,2026-27
 269,27,27/02/2027 15:00,St. James' Park,Newcastle,Brentford,,2026,2026-27
-270,27,27/02/2027 15:00,Tottenham Hotspur Stadium,Tottenham,Liverpool,,2026,2026-27
+270,27,27/02/2027 17:30,Tottenham Hotspur Stadium,Tottenham,Liverpool,,2026,2026-27
+261,27,28/02/2027 14:00,Villa Park,Aston Villa,Chelsea,,2026,2026-27
+268,27,28/02/2027 16:30,Old Trafford,Man United,Arsenal,,2026,2026-27
 271,28,03/03/2027 20:00,Vitality Stadium,Bournemouth,Tottenham,,2026,2026-27
 272,28,03/03/2027 20:00,Emirates Stadium,Arsenal,Crystal Palace,,2026,2026-27
 273,28,03/03/2027 20:00,Gtech Community Stadium,Brentford,Ipswich,,2026,2026-27

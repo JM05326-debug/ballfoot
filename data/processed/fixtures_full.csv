@@ -3269,46 +3269,46 @@ Season,SeasonStartYear,RoundNumber,Date,HomeTeam,AwayTeam,Venue,Played
 2026-27,2026,23,2027-01-31 14:00:00,Tottenham,Sunderland,Tottenham Hotspur Stadium,False
 2026-27,2026,23,2027-01-31 16:30:00,Man City,Arsenal,Etihad Stadium,False
 2026-27,2026,23,2027-02-01 20:00:00,Brentford,Man United,Gtech Community Stadium,False
-2026-27,2026,24,2027-02-06 15:00:00,Arsenal,Liverpool,Emirates Stadium,False
+2026-27,2026,24,2027-02-05 20:00:00,Leeds,Bournemouth,Elland Road,False
+2026-27,2026,24,2027-02-06 12:30:00,Ipswich,Tottenham,Portman Road,False
 2026-27,2026,24,2027-02-06 15:00:00,Brighton,Hull,American Express Stadium,False
 2026-27,2026,24,2027-02-06 15:00:00,Crystal Palace,Coventry,Selhurst Park,False
-2026-27,2026,24,2027-02-06 15:00:00,Everton,Newcastle,Hill Dickinson Stadium,False
-2026-27,2026,24,2027-02-06 15:00:00,Fulham,Man City,Craven Cottage,False
-2026-27,2026,24,2027-02-06 15:00:00,Ipswich,Tottenham,Portman Road,False
-2026-27,2026,24,2027-02-06 15:00:00,Leeds,Bournemouth,Elland Road,False
-2026-27,2026,24,2027-02-06 15:00:00,Man United,Chelsea,Old Trafford,False
 2026-27,2026,24,2027-02-06 15:00:00,Nott'm Forest,Brentford,The City Ground,False
 2026-27,2026,24,2027-02-06 15:00:00,Sunderland,Aston Villa,Stadium of Light,False
-2026-27,2026,25,2027-02-10 20:00:00,Aston Villa,Bournemouth,Villa Park,False
-2026-27,2026,25,2027-02-10 20:00:00,Coventry,Liverpool,Coventry Building Society Arena,False
-2026-27,2026,25,2027-02-10 20:00:00,Crystal Palace,Brentford,Selhurst Park,False
-2026-27,2026,25,2027-02-10 20:00:00,Everton,Leeds,Hill Dickinson Stadium,False
-2026-27,2026,25,2027-02-10 20:00:00,Fulham,Nott'm Forest,Craven Cottage,False
-2026-27,2026,25,2027-02-10 20:00:00,Hull,Sunderland,MKM Stadium,False
-2026-27,2026,25,2027-02-10 20:00:00,Ipswich,Arsenal,Portman Road,False
-2026-27,2026,25,2027-02-10 20:00:00,Man United,Brighton,Old Trafford,False
-2026-27,2026,25,2027-02-10 20:00:00,Newcastle,Chelsea,St. James' Park,False
-2026-27,2026,25,2027-02-10 20:00:00,Tottenham,Man City,Tottenham Hotspur Stadium,False
+2026-27,2026,24,2027-02-06 17:30:00,Man United,Chelsea,Old Trafford,False
+2026-27,2026,24,2027-02-07 14:00:00,Everton,Newcastle,Hill Dickinson Stadium,False
+2026-27,2026,24,2027-02-07 14:00:00,Fulham,Man City,Craven Cottage,False
+2026-27,2026,24,2027-02-07 16:30:00,Arsenal,Liverpool,Emirates Stadium,False
+2026-27,2026,25,2027-02-09 19:30:00,Aston Villa,Bournemouth,Villa Park,False
+2026-27,2026,25,2027-02-09 19:30:00,Crystal Palace,Brentford,Selhurst Park,False
+2026-27,2026,25,2027-02-09 19:30:00,Hull,Sunderland,MKM Stadium,False
+2026-27,2026,25,2027-02-09 20:15:00,Man United,Brighton,Old Trafford,False
+2026-27,2026,25,2027-02-10 19:30:00,Coventry,Liverpool,Coventry Building Society Arena,False
+2026-27,2026,25,2027-02-10 19:30:00,Everton,Leeds,Hill Dickinson Stadium,False
+2026-27,2026,25,2027-02-10 19:30:00,Fulham,Nott'm Forest,Craven Cottage,False
+2026-27,2026,25,2027-02-10 19:30:00,Newcastle,Chelsea,St. James' Park,False
+2026-27,2026,25,2027-02-10 20:15:00,Tottenham,Man City,Tottenham Hotspur Stadium,False
+2026-27,2026,25,2027-02-11 20:00:00,Ipswich,Arsenal,Portman Road,False
+2026-27,2026,26,2027-02-20 12:30:00,Arsenal,Fulham,Emirates Stadium,False
 2026-27,2026,26,2027-02-20 15:00:00,Bournemouth,Crystal Palace,Vitality Stadium,False
-2026-27,2026,26,2027-02-20 15:00:00,Arsenal,Fulham,Emirates Stadium,False
 2026-27,2026,26,2027-02-20 15:00:00,Brentford,Coventry,Gtech Community Stadium,False
-2026-27,2026,26,2027-02-20 15:00:00,Brighton,Tottenham,American Express Stadium,False
 2026-27,2026,26,2027-02-20 15:00:00,Chelsea,Ipswich,Stamford Bridge,False
 2026-27,2026,26,2027-02-20 15:00:00,Leeds,Aston Villa,Elland Road,False
-2026-27,2026,26,2027-02-20 15:00:00,Liverpool,Hull,Anfield,False
-2026-27,2026,26,2027-02-20 15:00:00,Man City,Newcastle,Etihad Stadium,False
-2026-27,2026,26,2027-02-20 15:00:00,Nott'm Forest,Man United,The City Ground,False
 2026-27,2026,26,2027-02-20 15:00:00,Sunderland,Everton,Stadium of Light,False
-2026-27,2026,27,2027-02-27 15:00:00,Aston Villa,Chelsea,Villa Park,False
+2026-27,2026,26,2027-02-20 17:30:00,Man City,Newcastle,Etihad Stadium,False
+2026-27,2026,26,2027-02-21 14:00:00,Liverpool,Hull,Anfield,False
+2026-27,2026,26,2027-02-21 16:30:00,Nott'm Forest,Man United,The City Ground,False
+2026-27,2026,26,2027-02-22 20:00:00,Brighton,Tottenham,American Express Stadium,False
+2026-27,2026,27,2027-02-26 20:00:00,Fulham,Leeds,Craven Cottage,False
+2026-27,2026,27,2027-02-27 12:30:00,Hull,Man City,MKM Stadium,False
 2026-27,2026,27,2027-02-27 15:00:00,Coventry,Bournemouth,Coventry Building Society Arena,False
 2026-27,2026,27,2027-02-27 15:00:00,Crystal Palace,Sunderland,Selhurst Park,False
 2026-27,2026,27,2027-02-27 15:00:00,Everton,Nott'm Forest,Hill Dickinson Stadium,False
-2026-27,2026,27,2027-02-27 15:00:00,Fulham,Leeds,Craven Cottage,False
-2026-27,2026,27,2027-02-27 15:00:00,Hull,Man City,MKM Stadium,False
 2026-27,2026,27,2027-02-27 15:00:00,Ipswich,Brighton,Portman Road,False
-2026-27,2026,27,2027-02-27 15:00:00,Man United,Arsenal,Old Trafford,False
 2026-27,2026,27,2027-02-27 15:00:00,Newcastle,Brentford,St. James' Park,False
-2026-27,2026,27,2027-02-27 15:00:00,Tottenham,Liverpool,Tottenham Hotspur Stadium,False
+2026-27,2026,27,2027-02-27 17:30:00,Tottenham,Liverpool,Tottenham Hotspur Stadium,False
+2026-27,2026,27,2027-02-28 14:00:00,Aston Villa,Chelsea,Villa Park,False
+2026-27,2026,27,2027-02-28 16:30:00,Man United,Arsenal,Old Trafford,False
 2026-27,2026,28,2027-03-03 20:00:00,Bournemouth,Tottenham,Vitality Stadium,False
 2026-27,2026,28,2027-03-03 20:00:00,Arsenal,Crystal Palace,Emirates Stadium,False
 2026-27,2026,28,2027-03-03 20:00:00,Brentford,Ipswich,Gtech Community Stadium,False
