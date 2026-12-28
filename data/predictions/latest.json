@@ -5,10 +5,10 @@
     "away_team": "Leeds",
     "date": "2026-12-26 12:30:00",
     "round": 17,
-    "model_version": "model_v020",
-    "p_home_win": 0.4551342709564984,
-    "p_draw": 0.26351572498298975,
-    "p_away_win": 0.2813500040605118,
+    "model_version": "model_v021",
+    "p_home_win": 0.45472383879498135,
+    "p_draw": 0.2636042714426743,
+    "p_away_win": 0.2816718897623443,
     "predicted_score": "1-1",
     "top_scorelines": [
       {
@@ -104,13 +104,13 @@
       ]
     },
     "ensemble_weights_used": {
-      "LogisticRegression": 0.14674186296241584,
-      "RandomForest": 0.1501344173220326,
-      "XGBoost": 0.13500732929685189,
-      "LightGBM": 0.1259810482153554,
-      "CatBoost": 0.15045448475931114,
-      "Poisson": 0.1487327091553432,
-      "Fuzzy": 0.14294814828869007
+      "LogisticRegression": 0.1465731219821562,
+      "RandomForest": 0.14979748365202847,
+      "XGBoost": 0.137011736021091,
+      "LightGBM": 0.1258361801371412,
+      "CatBoost": 0.14944139309143425,
+      "Poisson": 0.14855631570682387,
+      "Fuzzy": 0.1427837694093251
     }
   },
   {
@@ -119,10 +119,10 @@
     "away_team": "Sunderland",
     "date": "2026-12-26 15:00:00",
     "round": 17,
-    "model_version": "model_v020",
-    "p_home_win": 0.39181961821760086,
-    "p_draw": 0.2544548794621724,
-    "p_away_win": 0.35372550232022687,
+    "model_version": "model_v021",
+    "p_home_win": 0.3911922631425025,
+    "p_draw": 0.25469015795649996,
+    "p_away_win": 0.3541175789009975,
     "predicted_score": "1-1",
     "top_scorelines": [
       {
@@ -218,13 +218,13 @@
       ]
     },
     "ensemble_weights_used": {
-      "LogisticRegression": 0.14674186296241584,
-      "RandomForest": 0.1501344173220326,
-      "XGBoost": 0.13500732929685189,
-      "LightGBM": 0.1259810482153554,
-      "CatBoost": 0.15045448475931114,
-      "Poisson": 0.1487327091553432,
-      "Fuzzy": 0.14294814828869007
+      "LogisticRegression": 0.1465731219821562,
+      "RandomForest": 0.14979748365202847,
+      "XGBoost": 0.137011736021091,
+      "LightGBM": 0.1258361801371412,
+      "CatBoost": 0.14944139309143425,
+      "Poisson": 0.14855631570682387,
+      "Fuzzy": 0.1427837694093251
     }
   },
   {
@@ -233,10 +233,10 @@
     "away_team": "Brighton",
     "date": "2026-12-26 15:00:00",
     "round": 17,
-    "model_version": "model_v020",
-    "p_home_win": 0.2693201845594443,
-    "p_draw": 0.24177603127327543,
-    "p_away_win": 0.4889037841672803,
+    "model_version": "model_v021",
+    "p_home_win": 0.2683705375170851,
+    "p_draw": 0.2424496384521012,
+    "p_away_win": 0.48917982403081356,
     "predicted_score": "1-1",
     "top_scorelines": [
       {
@@ -332,13 +332,13 @@
       ]
     },
     "ensemble_weights_used": {
-      "LogisticRegression": 0.14674186296241584,
-      "RandomForest": 0.1501344173220326,
-      "XGBoost": 0.13500732929685189,
-      "LightGBM": 0.1259810482153554,
-      "CatBoost": 0.15045448475931114,
-      "Poisson": 0.1487327091553432,
-      "Fuzzy": 0.14294814828869007
+      "LogisticRegression": 0.1465731219821562,
+      "RandomForest": 0.14979748365202847,
+      "XGBoost": 0.137011736021091,
+      "LightGBM": 0.1258361801371412,
+      "CatBoost": 0.14944139309143425,
+      "Poisson": 0.14855631570682387,
+      "Fuzzy": 0.1427837694093251
     }
   },
   {
@@ -347,10 +347,10 @@
     "away_team": "Brentford",
     "date": "2026-12-26 15:00:00",
     "round": 17,
-    "model_version": "model_v020",
-    "p_home_win": 0.21549267711090145,
-    "p_draw": 0.23250551198797204,
-    "p_away_win": 0.5520018109011267,
+    "model_version": "model_v021",
+    "p_home_win": 0.21416136920819415,
+    "p_draw": 0.23328239555316393,
+    "p_away_win": 0.5525562352386418,
     "predicted_score": "1-2",
     "top_scorelines": [
       {
@@ -415,9 +415,9 @@
         0.5943858660423302
       ],
       "RandomForest": [
-        0.18657829436208684,
+        0.18657829436208687,
         0.2100553530867144,
-        0.6033663525511986
+        0.6033663525511987
       ],
       "XGBoost": [
         0.23079128563404083,
@@ -446,13 +446,13 @@
       ]
     },
     "ensemble_weights_used": {
-      "LogisticRegression": 0.14674186296241584,
-      "RandomForest": 0.1501344173220326,
-      "XGBoost": 0.13500732929685189,
-      "LightGBM": 0.1259810482153554,
-      "CatBoost": 0.15045448475931114,
-      "Poisson": 0.1487327091553432,
-      "Fuzzy": 0.14294814828869007
+      "LogisticRegression": 0.1465731219821562,
+      "RandomForest": 0.14979748365202847,
+      "XGBoost": 0.137011736021091,
+      "LightGBM": 0.1258361801371412,
+      "CatBoost": 0.14944139309143425,
+      "Poisson": 0.14855631570682387,
+      "Fuzzy": 0.1427837694093251
     }
   },
   {
@@ -461,10 +461,10 @@
     "away_team": "Bournemouth",
     "date": "2026-12-26 15:00:00",
     "round": 17,
-    "model_version": "model_v020",
-    "p_home_win": 0.3142195005064731,
-    "p_draw": 0.26407955468170463,
-    "p_away_win": 0.42170094481182224,
+    "model_version": "model_v021",
+    "p_home_win": 0.3128662686131324,
+    "p_draw": 0.26487031787792914,
+    "p_away_win": 0.42226341350893837,
     "predicted_score": "1-1",
     "top_scorelines": [
       {
@@ -560,13 +560,13 @@
       ]
     },
     "ensemble_weights_used": {
-      "LogisticRegression": 0.14674186296241584,
-      "RandomForest": 0.1501344173220326,
-      "XGBoost": 0.13500732929685189,
-      "LightGBM": 0.1259810482153554,
-      "CatBoost": 0.15045448475931114,
-      "Poisson": 0.1487327091553432,
-      "Fuzzy": 0.14294814828869007
+      "LogisticRegression": 0.1465731219821562,
+      "RandomForest": 0.14979748365202847,
+      "XGBoost": 0.137011736021091,
+      "LightGBM": 0.1258361801371412,
+      "CatBoost": 0.14944139309143425,
+      "Poisson": 0.14855631570682387,
+      "Fuzzy": 0.1427837694093251
     }
   },
   {
@@ -575,10 +575,10 @@
     "away_team": "Liverpool",
     "date": "2026-12-26 17:30:00",
     "round": 17,
-    "model_version": "model_v020",
-    "p_home_win": 0.33636270967458815,
-    "p_draw": 0.27356344666230226,
-    "p_away_win": 0.39007384366310954,
+    "model_version": "model_v021",
+    "p_home_win": 0.335188836873438,
+    "p_draw": 0.27440632668395865,
+    "p_away_win": 0.39040483644260343,
     "predicted_score": "1-1",
     "top_scorelines": [
       {
@@ -643,9 +643,9 @@
         0.37861847733501264
       ],
       "RandomForest": [
-        0.30197396885307154,
+        0.3019739688530716,
         0.26569921450425915,
-        0.43232681664266903
+        0.43232681664266914
       ],
       "XGBoost": [
         0.3701651990413666,
@@ -674,13 +674,13 @@
       ]
     },
     "ensemble_weights_used": {
-      "LogisticRegression": 0.14674186296241584,
-      "RandomForest": 0.1501344173220326,
-      "XGBoost": 0.13500732929685189,
-      "LightGBM": 0.1259810482153554,
-      "CatBoost": 0.15045448475931114,
-      "Poisson": 0.1487327091553432,
-      "Fuzzy": 0.14294814828869007
+      "LogisticRegression": 0.1465731219821562,
+      "RandomForest": 0.14979748365202847,
+      "XGBoost": 0.137011736021091,
+      "LightGBM": 0.1258361801371412,
+      "CatBoost": 0.14944139309143425,
+      "Poisson": 0.14855631570682387,
+      "Fuzzy": 0.1427837694093251
     }
   },
   {
@@ -689,10 +689,10 @@
     "away_team": "Man City",
     "date": "2026-12-26 20:00:00",
     "round": 17,
-    "model_version": "model_v020",
-    "p_home_win": 0.3590090909192664,
-    "p_draw": 0.2665647944293673,
-    "p_away_win": 0.3744261146513663,
+    "model_version": "model_v021",
+    "p_home_win": 0.35818460960510295,
+    "p_draw": 0.2671519500031382,
+    "p_away_win": 0.37466344039175886,
     "predicted_score": "1-1",
     "top_scorelines": [
       {
@@ -757,7 +757,7 @@
         0.359646516649452
       ],
       "RandomForest": [
-        0.39758936617996554,
+        0.3975893661799656,
         0.2989686343248563,
         0.3034419994951785
       ],
@@ -788,13 +788,13 @@
       ]
     },
     "ensemble_weights_used": {
-      "LogisticRegression": 0.14674186296241584,
-      "RandomForest": 0.1501344173220326,
-      "XGBoost": 0.13500732929685189,
-      "LightGBM": 0.1259810482153554,
-      "CatBoost": 0.15045448475931114,
-      "Poisson": 0.1487327091553432,
-      "Fuzzy": 0.14294814828869007
+      "LogisticRegression": 0.1465731219821562,
+      "RandomForest": 0.14979748365202847,
+      "XGBoost": 0.137011736021091,
+      "LightGBM": 0.1258361801371412,
+      "CatBoost": 0.14944139309143425,
+      "Poisson": 0.14855631570682387,
+      "Fuzzy": 0.1427837694093251
     }
   },
   {
@@ -803,10 +803,10 @@
     "away_team": "Chelsea",
     "date": "2026-12-27 14:00:00",
     "round": 17,
-    "model_version": "model_v020",
-    "p_home_win": 0.232324980225312,
-    "p_draw": 0.24734790487018246,
-    "p_away_win": 0.5203271149045056,
+    "model_version": "model_v021",
+    "p_home_win": 0.23076647895234081,
+    "p_draw": 0.24826946365824404,
+    "p_away_win": 0.5209640573894151,
     "predicted_score": "1-2",
     "top_scorelines": [
       {
@@ -902,13 +902,13 @@
       ]
     },
     "ensemble_weights_used": {
-      "LogisticRegression": 0.14674186296241584,
-      "RandomForest": 0.1501344173220326,
-      "XGBoost": 0.13500732929685189,
-      "LightGBM": 0.1259810482153554,
-      "CatBoost": 0.15045448475931114,
-      "Poisson": 0.1487327091553432,
-      "Fuzzy": 0.14294814828869007
+      "LogisticRegression": 0.1465731219821562,
+      "RandomForest": 0.14979748365202847,
+      "XGBoost": 0.137011736021091,
+      "LightGBM": 0.1258361801371412,
+      "CatBoost": 0.14944139309143425,
+      "Poisson": 0.14855631570682387,
+      "Fuzzy": 0.1427837694093251
     }
   },
   {
@@ -917,10 +917,10 @@
     "away_team": "Nott'm Forest",
     "date": "2026-12-27 16:30:00",
     "round": 17,
-    "model_version": "model_v020",
-    "p_home_win": 0.4153286190600484,
-    "p_draw": 0.25040318505929476,
-    "p_away_win": 0.33426819588065676,
+    "model_version": "model_v021",
+    "p_home_win": 0.4152591362150913,
+    "p_draw": 0.2504568789926435,
+    "p_away_win": 0.3342839847922652,
     "predicted_score": "1-1",
     "top_scorelines": [
       {
@@ -1016,13 +1016,13 @@
       ]
     },
     "ensemble_weights_used": {
-      "LogisticRegression": 0.14674186296241584,
-      "RandomForest": 0.1501344173220326,
-      "XGBoost": 0.13500732929685189,
-      "LightGBM": 0.1259810482153554,
-      "CatBoost": 0.15045448475931114,
-      "Poisson": 0.1487327091553432,
-      "Fuzzy": 0.14294814828869007
+      "LogisticRegression": 0.1465731219821562,
+      "RandomForest": 0.14979748365202847,
+      "XGBoost": 0.137011736021091,
+      "LightGBM": 0.1258361801371412,
+      "CatBoost": 0.14944139309143425,
+      "Poisson": 0.14855631570682387,
+      "Fuzzy": 0.1427837694093251
     }
   },
   {
@@ -1031,10 +1031,10 @@
     "away_team": "Arsenal",
     "date": "2026-12-27 19:00:00",
     "round": 17,
-    "model_version": "model_v020",
-    "p_home_win": 0.22742295217312464,
-    "p_draw": 0.24832793040109805,
-    "p_away_win": 0.5242491174257773,
+    "model_version": "model_v021",
+    "p_home_win": 0.22593038000439208,
+    "p_draw": 0.24934335199973437,
+    "p_away_win": 0.5247262679958735,
     "predicted_score": "0-2",
     "top_scorelines": [
       {
@@ -1099,7 +1099,7 @@
         0.6296920483226237
       ],
       "RandomForest": [
-        0.2261327005663469,
+        0.22613270056634693,
         0.2653463945072297,
         0.5085209049264239
       ],
@@ -1130,13 +1130,13 @@
       ]
     },
     "ensemble_weights_used": {
-      "LogisticRegression": 0.14674186296241584,
-      "RandomForest": 0.1501344173220326,
-      "XGBoost": 0.13500732929685189,
-      "LightGBM": 0.1259810482153554,
-      "CatBoost": 0.15045448475931114,
-      "Poisson": 0.1487327091553432,
-      "Fuzzy": 0.14294814828869007
+      "LogisticRegression": 0.1465731219821562,
+      "RandomForest": 0.14979748365202847,
+      "XGBoost": 0.137011736021091,
+      "LightGBM": 0.1258361801371412,
+      "CatBoost": 0.14944139309143425,
+      "Poisson": 0.14855631570682387,
+      "Fuzzy": 0.1427837694093251
     }
   }
 ]
