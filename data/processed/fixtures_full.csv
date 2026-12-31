@@ -3209,16 +3209,16 @@ Season,SeasonStartYear,RoundNumber,Date,HomeTeam,AwayTeam,Venue,Played
 2026-27,2026,17,2026-12-27 14:00:00,Coventry,Chelsea,Coventry Building Society Arena,True
 2026-27,2026,17,2026-12-27 16:30:00,Man United,Nott'm Forest,Old Trafford,True
 2026-27,2026,17,2026-12-27 19:00:00,Crystal Palace,Arsenal,Selhurst Park,True
-2026-27,2026,18,2026-12-29 19:30:00,Hull,Leeds,MKM Stadium,False
-2026-27,2026,18,2026-12-29 19:30:00,Tottenham,Brighton,Tottenham Hotspur Stadium,False
-2026-27,2026,18,2026-12-29 20:15:00,Everton,Man City,Hill Dickinson Stadium,False
-2026-27,2026,18,2026-12-30 19:30:00,Coventry,Brentford,Coventry Building Society Arena,False
-2026-27,2026,18,2026-12-30 19:30:00,Crystal Palace,Bournemouth,Selhurst Park,False
-2026-27,2026,18,2026-12-30 19:30:00,Fulham,Arsenal,Craven Cottage,False
-2026-27,2026,18,2026-12-30 19:30:00,Man United,Sunderland,Old Trafford,False
-2026-27,2026,18,2026-12-30 19:30:00,Newcastle,Nott'm Forest,St. James' Park,False
-2026-27,2026,18,2026-12-30 20:15:00,Aston Villa,Liverpool,Villa Park,False
-2026-27,2026,18,2026-12-30 20:15:00,Ipswich,Chelsea,Portman Road,False
+2026-27,2026,18,2026-12-29 19:30:00,Hull,Leeds,MKM Stadium,True
+2026-27,2026,18,2026-12-29 19:30:00,Tottenham,Brighton,Tottenham Hotspur Stadium,True
+2026-27,2026,18,2026-12-29 20:15:00,Everton,Man City,Hill Dickinson Stadium,True
+2026-27,2026,18,2026-12-30 19:30:00,Coventry,Brentford,Coventry Building Society Arena,True
+2026-27,2026,18,2026-12-30 19:30:00,Crystal Palace,Bournemouth,Selhurst Park,True
+2026-27,2026,18,2026-12-30 19:30:00,Fulham,Arsenal,Craven Cottage,True
+2026-27,2026,18,2026-12-30 19:30:00,Man United,Sunderland,Old Trafford,True
+2026-27,2026,18,2026-12-30 19:30:00,Newcastle,Nott'm Forest,St. James' Park,True
+2026-27,2026,18,2026-12-30 20:15:00,Aston Villa,Liverpool,Villa Park,True
+2026-27,2026,18,2026-12-30 20:15:00,Ipswich,Chelsea,Portman Road,True
 2026-27,2026,19,2027-01-01 20:00:00,Leeds,Everton,Elland Road,False
 2026-27,2026,19,2027-01-02 12:30:00,Brighton,Man United,American Express Stadium,False
 2026-27,2026,19,2027-01-02 15:00:00,Arsenal,Ipswich,Emirates Stadium,False
